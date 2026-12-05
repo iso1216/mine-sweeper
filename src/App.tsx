@@ -19,7 +19,7 @@ const App: React.FC = () => {
     setTime(-2);
   }
 
-  const ViweController = (): JSX.Element | null => {
+  const ViweController = (): React.JSX.Element | null => {
     switch (view) {
       case 0:
         return <Start setView={setView} setWidth={setWidth} setHeight={setHeight} setBombs={setBombs} />;
